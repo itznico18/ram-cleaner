@@ -1,0 +1,9 @@
+id = "ram-cleaner"
+name = "Clear RAM"
+icon = "paint-brush-household"
+size = "small"
+run = ["python", "main.py"]
+page_size = [640, 480]
+description = "One-click Windows RAM cleanup. Trims accessible process working sets and requests a standby-list purge."
+author = "Nico"
+version = "1.0.0"
